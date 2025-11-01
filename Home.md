@@ -47,7 +47,7 @@ Add the dependency and configure the annotation processor in your `pom.xml`:
 <dependency>
     <groupId>io.github.zaccalos7</groupId>
     <artifactId>customExceptions</artifactId>
-    <version>version</version>
+    <version>1.X.X</version>
     <scope>compile</scope>
 </dependency>
 
@@ -61,7 +61,7 @@ Add the dependency and configure the annotation processor in your `pom.xml`:
                     <path>
                         <groupId>io.github.zaccalos7</groupId>
                         <artifactId>customExceptions</artifactId>
-                        <version>version</version>
+                        <version>1.X.X</version>
                     </path>
                 </annotationProcessorPaths>
             </configuration>
